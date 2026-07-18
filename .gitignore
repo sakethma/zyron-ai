@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+database/zyron.db
+database/zyron.db-journal
+database/zyron.db-wal
+database/chroma/
+*.log
+zyron.spec
+build/
+dist/

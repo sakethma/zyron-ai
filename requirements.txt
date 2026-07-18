@@ -1,0 +1,41 @@
+# ZYRON/requirements.txt
+# Offline-first local assistant dependencies catalog
+
+# ==========================================
+# 1. CORE UI FRAMEWORK
+# ==========================================
+PySide6>=6.6.0
+
+# ==========================================
+# 2. AUDIO PIPELINE (STT, TTS, Wake Word)
+# ==========================================
+sounddevice>=0.4.6
+pyaudio>=0.2.14
+numpy>=1.24.0,<2.0.0
+faster-whisper>=1.0.0
+openwakeword>=0.5.1
+onnxruntime>=1.17.0
+
+# ==========================================
+# 3. VISION MODULE (OCR, Face, QR)
+# ==========================================
+opencv-python>=4.9.0.80
+easyocr>=1.7.1
+insightface>=0.7.3
+
+# ==========================================
+# 4. OS AUTOMATION & SHELL INTERFACE
+# ==========================================
+pyautogui>=0.9.54
+keyboard>=0.13.5
+pywin32>=306; sys_platform == 'win32'
+playwright>=1.42.0
+
+# ==========================================
+# 5. COGNITION CORE & VECTOR STORAGE
+# ==========================================
+ollama>=0.1.8
+chromadb>=0.4.24
+psutil>=5.9.8
+python-dotenv>=1.0.1
+requests>=2.31.0
